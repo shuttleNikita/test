@@ -1,2 +1,2 @@
 my text for Git
-new text
+new text and another
